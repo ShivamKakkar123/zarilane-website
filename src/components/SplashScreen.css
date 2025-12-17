@@ -1,0 +1,25 @@
+/* src/components/SplashScreen.css */
+
+.splash-screen {
+  /* Make it a full-screen overlay */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  /* Use the light background from your screenshot */
+  background-color: #fcfcfc; 
+  z-index: 9999;
+
+  /* Center the logo */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.splash-logo {
+  /* Set a size for your logo */
+  max-height: 250px; /* Adjust this value as needed */
+  width: auto;
+  height: auto;
+}

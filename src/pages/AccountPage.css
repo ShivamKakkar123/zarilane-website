@@ -1,0 +1,99 @@
+.account-page-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px 40px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.account-header {
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.account-header h1 {
+  margin: 0;
+  color: #333;
+}
+
+.account-header p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-top: 8px;
+}
+
+.account-header p strong {
+  color: var(--color-primary, #8B734A);
+}
+
+/* --- Order History Table --- */
+.order-history h2 {
+  color: #333;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.order-table th,
+.order-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-table th {
+  background-color: #f9f9f9;
+  font-weight: 600;
+  color: #444;
+}
+
+.order-table tr:last-child td {
+  border-bottom: none;
+}
+
+.order-table tr:hover {
+  background-color: #fcfcfc;
+}
+
+/* --- Login Link (if not logged in) --- */
+.account-auth-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: var(--color-primary, #8B734A);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.account-auth-link:hover {
+  background-color: var(--color-primary-dark, #725e3a);
+}
+.account-page-with-bg {
+  position: relative;
+  background-color: #f9f8f3; /* match brand background */
+  overflow: hidden;
+  padding: 2rem;
+}
+
+.page-bg-motif {
+  position: absolute;
+  inset: 0;
+  background: url('/path-to-assets/indian-motif-faint.png') repeat center/cover;
+  opacity: 0.07;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.account-page-with-bg > * {
+  position: relative;
+  z-index: 5;
+}
