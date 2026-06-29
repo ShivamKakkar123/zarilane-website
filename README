@@ -1,0 +1,19 @@
+Zarilane – Luxury E-Commerce Platform
+
+## Overview
+Full-stack e-commerce platform built using ReactJS and Supabase with user authentication, product catalog, cart, wishlist, and admin dashboard.
+
+## Features
+- User authentication and account management
+- Product catalog with filtering and details
+- Cart and checkout workflow
+- Wishlist functionality
+- Admin panel for product and order management
+
+## Tech Stack
+- Frontend: ReactJS
+- Backend: Supabase (Auth + Database)
+- Routing: React Router
+
+## Demo
+(Localhost project – demo available on request)
